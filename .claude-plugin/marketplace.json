@@ -1,0 +1,35 @@
+{
+  "name": "que-stage",
+  "owner": {
+    "name": "QUE Stage",
+    "email": "info@matukufilm.com"
+  },
+  "metadata": {
+    "description": "The QUE Stage plugin: design stage lighting in QUE Stage for Mac from your AI app."
+  },
+  "plugins": [
+    {
+      "name": "que-stage",
+      "source": "./",
+      "description": "Connect your AI app to QUE Stage for Mac and design stage lighting by talking: fixtures, groups, stage plot, scenes, FX, DESK and cue list. It never controls the lights.",
+      "version": "1.1.4",
+      "author": {
+        "name": "QUE Stage",
+        "email": "info@matukufilm.com",
+        "url": "https://questageapp.com"
+      },
+      "homepage": "https://questageapp.com/ai.html",
+      "license": "MIT",
+      "keywords": [
+        "lighting",
+        "stage",
+        "theatre",
+        "concert",
+        "philips-hue",
+        "cue-list",
+        "lighting-design"
+      ],
+      "category": "design"
+    }
+  ]
+}
