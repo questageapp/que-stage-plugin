@@ -122,9 +122,11 @@ These remove something, or replace a whole list (items left out are removed). Th
 
 ## What is in this repository
 
-- `.claude-plugin/plugin.json`, `.mcp.json`: the Claude plugin. It starts `node server/index.js`.
-- `plugin.json`, `mcp.json`: the same plugin for the ChatGPT desktop app (runs locally).
-- `server/`: the local MCP server as plain JavaScript (`index.js`, `que-client.js`, `tools.js`, `protocol.js`) and the open-source packages it uses (`server/node_modules`: the MCP SDK, zod, ws and their dependencies), each with its own license.
+- `claude/`: the Claude plugin (this is the folder submitted to the Claude directory).
+  - `.claude-plugin/plugin.json`, `.mcp.json`: the plugin definition. It starts `node server/index.js`.
+  - `server/index.js`: the local MCP server as one readable (not minified) JavaScript file. It contains the QUE client and tools, plus the open-source MCP SDK, zod and ws (all MIT) with their license notices.
+- `.claude-plugin/marketplace.json`: lets `/plugin install` find the plugin in `claude/`.
+- `plugin.json`, `mcp.json`: the same plugin for the ChatGPT desktop app (runs locally, uses `claude/server/index.js`).
 
 ## Support
 

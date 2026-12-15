@@ -5,9 +5,9 @@
       "type": "stdio",
       "command": "node",
       "args": [
-        "${PLUGIN_ROOT}/server/index.js"
+        "${PLUGIN_ROOT}/claude/server/index.js"
       ],
-      "cwd": "${PLUGIN_ROOT}"
+      "cwd": "${PLUGIN_ROOT}/claude"
     }
   }
 }

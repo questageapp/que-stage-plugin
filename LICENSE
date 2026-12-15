@@ -21,4 +21,4 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 This license covers this plugin only. The QUE Stage app is not open source.
-Third-party packages in server/node_modules keep their own licenses (see each package's folder).
+server/index.js also contains the MIT-licensed MCP SDK, zod and ws; their license notices stay in the file.
